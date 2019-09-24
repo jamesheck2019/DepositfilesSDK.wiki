@@ -41,6 +41,11 @@ Welcome to the DepositfilesSDK wiki!
 ```vb
 Dim cLENT as DepositfilesSDK.IClient = New DepositfilesSDK.DClient("USER", "PASS", Nothing)
 ```
+**set client with proxy**
+```vb
+Dim m_proxy = New DepositfilesSDK.ProxyConfig With {.SetProxy = True, .ProxyIP = "172.0.0.0", .ProxyPort = 80, .ProxyUsername = "usr", .ProxyPassword = "pas"}
+Dim cLENT as DepositfilesSDK.IClient = New DepositfilesSDK.DClient("USER", "PASS", Nothing, m_proxy)
+```
 **list root files/folders**
 ```vb
 Dim RSLT = Await cLENT.ListFiles()
