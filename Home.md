@@ -4,8 +4,9 @@ Welcome to the DepositfilesSDK wiki!
 
 `Download`
 [https://github.com/jamesheck2019/DepositfilesSDK/releases](https://github.com/jamesheck2019/DepositfilesSDK/releases)<br>
+`NuGet:`
+[![NuGet](https://img.shields.io/nuget/v/DeQmaTech.DepositfilesSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.DepositfilesSDK)<br>
 
-[![NuGet version (BlackBeltCoder.Silk)](https://img.shields.io/nuget/v/DeQmaTech.DepositfilesSDK.svg?style=plastic)](https://www.nuget.org/packages/DeQmaTech.DepositfilesSDK/)
 
 # List of functions:
 * GetToken
