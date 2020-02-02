@@ -6,7 +6,7 @@
 `NuGet:`
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.DepositfilesSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.DepositfilesSDK)<br>
 `Help:`
-[https://github.com/jamesheck2019/YandexSDK/wiki](https://github.com/jamesheck2019/YandexSDK/wiki)<br>
+[https://github.com/jamesheck2019/DepositfilesSDK/wiki](https://github.com/jamesheck2019/DepositfilesSDK/wiki)<br>
 
 
 **Features**
