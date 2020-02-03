@@ -47,7 +47,7 @@
 
 
 # CodeMap:
-![codemap](http://www.mediafire.com/convkey/67b704c1/wqb4vcjjn1fqr0wzg.jpg)
+![codemap](https://www.mediafire.com/convkey/67b704c1/wqb4vcjjn1fqr0wzg.jpg)
 
 
 # Code simple:
