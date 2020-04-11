@@ -19,31 +19,39 @@
 * Upload/Download cancellation support
 
 # List of functions:
-* GetToken
-* UserInfo
-* LockFile
-* UnlockMultipleFiles
-* UnlockFile
-* LockMultipleFiles
-* RemoteUploadMultiple
-* SearchFolder
-* MoveMultipleFiles
-* DeleteMultipleFolders
-* DeleteMultipleFiles
-* Search
-* GetDownloadToken
-* DeleteFile
-* RenameFile
-* MoveFile
-* DeleteFolderWithoutContains
-* RenameFolder
-* DeleteFolder
-* CreateNewFolder
-* List
-* ListFiles
-* ListFolders
-* Upload
-* RemoteUpload
+**Authentication**
+> * GetToken
+> * UserInfo
+
+**File**
+> * GetDownloadToken
+> * GetThumb
+> * Unlock
+> * Lock
+> * Rename
+> * Move
+> * Delete
+
+**Files**
+> * Delete
+> * Move
+
+**Folder**
+> * SearchFolder
+> * Rename
+> * DeleteParentWithoutSubs
+> * Delete
+> * Upload
+> * RemoteUploadMultiple
+> * RemoteUpload
+> * ListFiles
+
+**Root**
+> * RootID
+> * ListFolders
+> * ListFiles
+> * CreateNewFolder
+> * SearchFiles
 
 
 # CodeMap:
@@ -53,7 +61,7 @@
 # Code simple:
 ```csharp
 'first get auth token
-Dim tokn = Await DepositfilesSDK.Authentication.Token("user", "pass")
+Dim tokn = Await DepositfilesSDK.Authentication.GetToken("user", "pass")
 Dim cLENT As DepositfilesSDK.IClient = New DepositfilesSDK.DClient(tokn.data.token)
 
 ''or
